@@ -11,6 +11,6 @@ Make sure you are in `/home/gcloud/`
 
 To create a new virtual env: `conda create -n [name] python=3.7 anaconda`
 
-To open neural-portrait's virtual env: `source activate npenv`
+To open neural-portrait's virtual env: `conda activate npenv`
 
-To deactivate neural-portrait's virtual env: `source deactivate`
+To deactivate neural-portrait's virtual env: `conda deactivate`
