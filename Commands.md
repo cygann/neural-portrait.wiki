@@ -3,7 +3,7 @@ To turn on neural portrait vm: `gcloud compute instances start neural-portrait-v
 
 To turn off neural portrait vm: `gcloud compute instances stop neural-portrait-vm`
 
-To ssh into neural portrait vm: `gcloud compute --project "neural-portrait" ssh --zone "us-west1-b" "neural-portrait-vm"`
+To ssh into neural portrait vm: `gcloud compute --project "neural-portrait" ssh --zone "us-west1-b" "neural-portrait-gpu-vm"`
 
 
 # Virtual Environments
